@@ -217,4 +217,6 @@ __marimo__/
 
 #mlartifacts
 mlartifacts/
+mlruns/
+mlflow.db
 
